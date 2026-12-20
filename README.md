@@ -2,7 +2,7 @@
 
 **A Benchmark for Sidewalk Hazard Reconstruction from Consumer Phone Captures**
 
-[Nandi Yang](#)<sup>1,\*</sup>, [Zhizheng Liu](https://bosmallear.github.io/)<sup>1,\*</sup>, [Liu Liu](https://lyons66.github.io/)<sup>2</sup>, [Bolei Zhou](https://boleizhou.github.io/)<sup>1</sup><br>
+[Nandi Yang](https://github.com/nandiyang)<sup>1,\*</sup>, [Zhizheng Liu](https://bosmallear.github.io/)<sup>1,\*</sup>, [Liu Liu](https://lyons66.github.io/)<sup>2</sup>, [Bolei Zhou](https://boleizhou.github.io/)<sup>1</sup><br>
 <sup>1</sup> University of California, Los Angeles, <sup>2</sup> Massachusetts Institute of Technology, <sup>\*</sup> Equal contribution
 
 [![Project page](https://img.shields.io/badge/Project-page-blue)](https://vail.cs.ucla.edu/WalkHazard/)
